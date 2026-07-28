@@ -1,0 +1,49 @@
+.reviewCard {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  height: 100%;
+
+  padding: 28px;
+
+  background: var(--color-white);
+
+  border-radius: var(--radius);
+
+  box-shadow: var(--shadow);
+
+  transition:
+    transform var(--transition),
+    box-shadow var(--transition);
+}
+
+.reviewCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.12);
+}
+
+.rating {
+  color: #f5b301;
+
+  font-size: 1.2rem;
+
+  letter-spacing: 4px;
+}
+
+.comment {
+  flex: 1;
+
+  color: rgba(43, 33, 24, 0.75);
+
+  font-style: italic;
+
+  line-height: 1.8;
+}
+
+.name {
+  font-size: 1.05rem;
+  font-weight: 700;
+
+  color: var(--color-dark);
+}

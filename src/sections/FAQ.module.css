@@ -1,0 +1,13 @@
+.faq {
+  padding: var(--section-space) 0;
+}
+
+.list {
+  max-width: 700px;
+  margin-inline: auto;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 20px;
+}

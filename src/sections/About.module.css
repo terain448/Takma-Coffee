@@ -1,0 +1,95 @@
+.about {
+  padding: var(--section-space) 0;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 80px;
+  align-items: center;
+
+  margin-bottom: 80px;
+}
+
+.image {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+
+  border-radius: var(--radius);
+
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.15),
+      rgba(0, 0, 0, 0.15)
+    ),
+    url("/src/assets/images/about.webp") center/cover no-repeat;
+
+  box-shadow: var(--shadow);
+}
+
+.image:hover {
+  transform: scale(1.03);
+
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
+}
+
+.text {
+  font-family: var(--font-body);
+  font-weight: var(--fw-semibold);
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 24px;
+}
+
+.text p {
+  color: var(--color-text-light);
+
+  font-size: 1.2rem;
+  line-height: 1.8;
+}
+
+.statistics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 24px;
+}
+
+@media (max-width: 900px) {
+  .content {
+    grid-template-columns: 1fr;
+
+    gap: 40px;
+  }
+
+  .image {
+    max-width: 420px;
+    margin-inline: auto;
+  }
+
+  .statistics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .counter {
+    min-height: 160px;
+    padding: 24px 20px;
+  }
+
+  .number {
+    font-size: 2.5rem;
+  }
+
+  .label {
+    font-size: .95rem;
+  }
+
+  .statistics {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}

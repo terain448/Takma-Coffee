@@ -1,0 +1,35 @@
+.reservationForm {
+  display: grid;
+  gap: 20px;
+}
+
+.reservationForm input {
+  width: 100%;
+
+  padding: 16px 20px;
+
+  background: var(--color-white);
+
+  border: 1px solid rgba(43, 33, 24, 0.12);
+  border-radius: var(--radius);
+
+  color: var(--color-dark);
+
+  transition:
+    border-color var(--transition),
+    box-shadow var(--transition);
+}
+
+.reservationForm input::placeholder {
+  color: rgba(43, 33, 24, 0.5);
+}
+
+.reservationForm input:focus {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 4px rgba(111, 78, 55, 0.12);
+}
+
+.submitButton {
+  justify-content: center;
+  margin-top: 8px;
+}
