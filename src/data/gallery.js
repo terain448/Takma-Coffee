@@ -1,32 +1,41 @@
+import gallery1 from "../assets/images/gallery/gallery-1.webp";
+import gallery2 from "../assets/images/gallery/gallery-2.webp";
+import gallery3 from "../assets/images/gallery/gallery-3.webp";
+import gallery4 from "../assets/images/gallery/gallery-4.webp";
+import gallery5 from "../assets/images/gallery/gallery-5.webp";
+import gallery6 from "../assets/images/gallery/gallery-6.webp";
+
+
+
 const gallery = [
   {
     id: 1,
-    image: "/src/assets/images/gallery-1.webp",
+    image: gallery1,
     alt: "Takma Coffee İç Mekan",
   },
   {
     id: 2,
-    image: "/src/assets/images/gallery-2.webp",
+    image: gallery2,
     alt: "Latte Sunumu",
   },
   {
     id: 3,
-    image: "/src/assets/images/gallery-3.webp",
+    image: gallery3,
     alt: "Espresso Hazırlanışı",
   },
   {
     id: 4,
-    image: "/src/assets/images/gallery-4.webp",
+    image: gallery4,
     alt: "Tatlı Vitrini",
   },
   {
     id: 5,
-    image: "/src/assets/images/gallery-5.webp",
+    image: gallery5,
     alt: "Kafe Atmosferi",
   },
   {
     id: 6,
-    image: "/src/assets/images/gallery-6.webp",
+    image: gallery6,
     alt: "Kahve Çekirdekleri",
   },
 ];
