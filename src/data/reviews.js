@@ -1,7 +1,7 @@
 const reviews = [
   {
     id: 1,
-    name: "Ayşe Demir",
+    name: "Murat Demir",
     rating: 5,
     comment:
       "Latte gerçekten harikaydı. Ortam çok sıcak ve samimi.",
@@ -15,7 +15,7 @@ const reviews = [
   },
   {
     id: 3,
-    name: "Zeynep Aydın",
+    name: "Mehmet Aydın",
     rating: 5,
     comment:
       "Tatlılar ve kahveler birbirini mükemmel tamamlıyor.",
